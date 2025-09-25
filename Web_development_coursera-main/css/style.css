@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.75em; /* 75% بزرگتر از متن معمولی */
+}
+
+.container {
+    width: 100%;
+}
+
+.section {
+    position: relative;
+    background-color: #f9f9f9;
+    border: 1px solid black;
+    margin: 10px;
+    padding: 40px 15px 15px 15px;
+    float: left;
+}
+
+.section-title {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px 20px;
+    border: 1px solid black;
+    font-size: 1.25em; /* 25% بزرگتر از متن معمولی */
+    font-weight: bold;
+}
+
+#section1 .section-title {
+    background-color: #ffcccc;
+}
+
+#section2 .section-title {
+    background-color: #ccffcc;
+}
+
+#section3 .section-title {
+    background-color: #ccccff;
+}
+
+/* Desktop View (992px and above) */
+@media (min-width: 992px) {
+    .section {
+        width: calc(33.33% - 20px);
+    }
+}
+
+/* Tablet View (768px to 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    #section1, #section2 {
+        width: calc(50% - 20px);
+    }
+    #section3 {
+        width: calc(100% - 20px);
+    }
+}
+
+/* Mobile View (767px and below) */
+@media (max-width: 767px) {
+    .section {
+        width: calc(100% - 20px);
+    }
+}
